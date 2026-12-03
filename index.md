@@ -251,7 +251,7 @@ image: /_images/IROH_Banner3.png
           Morning drive-time radio from Rio, Knoxville and the Twin Cities — now on the World Wide Web.
         </p>
         <p>
-          Sit back with Caleb, Geno and Justin “The Juice” for automotive excellence,
+          Sit back with Caleb, Geno and The Juice for automotive excellence,
           tales from the beyond and dispatches from the Global Fleet of Hammpions.
         </p>
       </div>
@@ -392,7 +392,7 @@ image: /_images/IROH_Banner3.png
         <article class="bureau-report">
           <img src="{{ '/_images/NewIROHLogo-TN.svg' | relative_url }}" alt="IROH Knoxville studio logo" loading="lazy">
           <h3>Knoxville</h3>
-          <p><strong>Justin “The Juice”</strong> covers the Appalachian motoring desk.</p>
+          <p><strong>The Juice</strong> covers the Appalachian motoring desk.</p>
         </article>
         <article class="bureau-report">
           <img src="{{ '/_images/NewIROHLogo-MN.svg' | relative_url }}" alt="IROH Twin Cities studio logo" loading="lazy">
