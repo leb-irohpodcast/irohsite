@@ -3,6 +3,24 @@
   "feed_link": "https://irohpodcast.com",
   "episodes": [
     {
+      "title": "Episode 30: The Hallux in the 21st Century - Unity & Struggle",
+      "link": "https://op3.dev/e/pinecast.com/listen/c90da98d-8ffa-4137-b84c-e9a87cfa4851.mp3?source=rss&ext=asset.mp3",
+      "guid": "https://pinecast.com/guid/c90da98d-8ffa-4137-b84c-e9a87cfa4851",
+      "published": "2026-12-11T03:00:00+00:00",
+      "duration": "00:51:28",
+      "episode_number": "30",
+      "episode_type": "",
+      "description_html": "<p>Caleb's toe is unionizing, The Juice's Porsche is moving backwards on the progress bar and IROH gives consideration to the material working conditions of the modern-day hallux. </p>\n<p>Episode 30 covers Tales of Foot, the trench warfare that is reviving a 944, last-mile logistical nightmares, transport and more. </p>\n<p>This week's episode of IROH is brought to you by Poulet-Vous, Campbell County's home for French-style Nashville Hot Chicken, with outposts in Jacksboro, Seymour and Ballplay. </p>\n<p>Send your questions, comments and flames to keep Geno warm to mailbag@irohpodcast.com</p><p><a href=\"/transcripts/episode-30-the-hallux-in-the-21st-century-unity-struggle/\">Read transcript</a></p><hr>",
+      "description_text": "Caleb's toe is unionizing, The Juice's Porsche is moving backwards on the progress bar and IROH gives consideration to the material working conditions of the modern-day hallux. Episode 30 covers Tales of Foot, the trench warfare that is reviving a 944, last-mile logistical nightmares, transport and more. This week's episode of IROH is brought to you by Poulet-Vous, Campbell County's home for French-style Nashville Hot Chicken, with outposts in Jacksboro, Seymour and Ballplay. Send your questions, comments and flames to keep Geno warm to mailbag@irohpodcast.com",
+      "audio_url": "https://op3.dev/e/pinecast.com/listen/c90da98d-8ffa-4137-b84c-e9a87cfa4851.mp3?source=rss&ext=asset.mp3",
+      "audio_type": "audio/mpeg",
+      "image_url": "https://storage.pinecast.net/cdn-cgi/image/width=1400,height=1400,fit=cover/podcasts/22715330-8a19-4424-beb2-7a289dcbde30/covers/2773e621-1af7-42fa-bb83-7cd271a18716/pixelframe-design_hunger-games-font-generator.jpg",
+      "transcript_source_url": "https://pnc.st/s/iroh/c90da98d/episode-30-the-hallux-in-the-21st-century-unity-struggle/transcript",
+      "transcript_path": "/transcripts/episode-30-the-hallux-in-the-21st-century-unity-struggle/",
+      "episode_path": "/broadcasts/episode-30-the-hallux-in-the-21st-century-unity-struggle/",
+      "duration_iso": "PT51M28S"
+    },
+    {
       "title": "Episode 29: Ten Hail Marys",
       "link": "https://op3.dev/e/pinecast.com/listen/6c4c5e8b-1cf9-44e3-b805-138902dff10d.mp3?source=rss&ext=asset.mp3",
       "guid": "https://pinecast.com/guid/6c4c5e8b-1cf9-44e3-b805-138902dff10d",
